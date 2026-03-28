@@ -1,0 +1,6 @@
+[submodule "LIBERO"]
+	path = LIBERO
+	url = https://github.com/Lifelong-Robot-Learning/LIBERO.git
+[submodule "openvla"]
+	path = openvla
+	url = https://github.com/openvla/openvla.git
